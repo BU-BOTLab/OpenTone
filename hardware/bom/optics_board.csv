@@ -1,0 +1,17 @@
+ref,value,description,manufacturer,manufacturer_part_number,supplier,supplier_part_number,footprint,side,fitted,unit_price_usd,notes
+C1,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,no,0.14,Pads left empty on the unit used in the validation study.
+C2,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,no,0.14,Pads left empty on the unit used in the validation study.
+C3,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,no,0.14,Pads left empty on the unit used in the validation study.
+C4,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,no,0.14,Pads left empty on the unit used in the validation study.
+D1,APS5130,COLOR SENSOR CURRENT/RGB 4-SMD,Kingbright,APS5130PD7C-P22,DigiKey,754-2215-1-ND,my_photodiode:APS5130,back,yes,1.75,
+D2,APS5130,COLOR SENSOR CURRENT/RGB 4-SMD,Kingbright,APS5130PD7C-P22,DigiKey,754-2215-1-ND,my_photodiode:APS5130,back,yes,1.75,
+D3,APS5130,COLOR SENSOR CURRENT/RGB 4-SMD,Kingbright,APS5130PD7C-P22,DigiKey,754-2215-1-ND,my_photodiode:APS5130,back,yes,1.75,
+D4,APS5130,COLOR SENSOR CURRENT/RGB 4-SMD,Kingbright,APS5130PD7C-P22,DigiKey,754-2215-1-ND,my_photodiode:APS5130,back,yes,1.75,
+J1,Conn_01x08,MALE HEADER VERTICAL SMD 8POS G/,SUPERIOR TECH,PHDD-SS008G1ABOGE-B005,DigiKey,4324-PHDD-SS008G1ABOGE-B005CT-ND,Connector_PinHeader_2.00mm:PinHeader_2x04_P2.00mm_Vertical_SMD,front,yes,0.40,
+J2,Conn_01x08,MALE HEADER VERTICAL SMD 8POS G/,SUPERIOR TECH,PHDD-SS008G1ABOGE-B005,DigiKey,4324-PHDD-SS008G1ABOGE-B005CT-ND,Connector_PinHeader_2.00mm:PinHeader_2x04_P2.00mm_Vertical_SMD,front,yes,0.40,
+J3,Conn_01x08,MALE HEADER VERTICAL SMD 8POS G/,SUPERIOR TECH,PHDD-SS008G1ABOGE-B005,DigiKey,4324-PHDD-SS008G1ABOGE-B005CT-ND,Connector_PinHeader_2.00mm:PinHeader_2x04_P2.00mm_Vertical_SMD,front,yes,0.40,
+J4,Conn_01x08,MALE HEADER VERTICAL SMD 8POS G/,SUPERIOR TECH,PHDD-SS008G1ABOGE-B005,DigiKey,4324-PHDD-SS008G1ABOGE-B005CT-ND,Connector_PinHeader_2.00mm:PinHeader_2x04_P2.00mm_Vertical_SMD,front,yes,0.40,
+LED1,WHITE_LED,LED XLAMP COOL WHITE 6500K SMD,Cree LED,MLBAWT-A1-0000-000W51,DigiKey,MLBAWT-A1-0000-000W51CT-ND,my_white_led:cree-xlamp,back,yes,0.26,"The LED sits in the printed LED tray, with its two wires soldered to these pads."
+LED2,WHITE_LED,LED XLAMP COOL WHITE 6500K SMD,Cree LED,MLBAWT-A1-0000-000W51,DigiKey,MLBAWT-A1-0000-000W51CT-ND,my_white_led:cree-xlamp,back,yes,0.26,"The LED sits in the printed LED tray, with its two wires soldered to these pads."
+LED3,WHITE_LED,LED XLAMP COOL WHITE 6500K SMD,Cree LED,MLBAWT-A1-0000-000W51,DigiKey,MLBAWT-A1-0000-000W51CT-ND,my_white_led:cree-xlamp,back,yes,0.26,"The LED sits in the printed LED tray, with its two wires soldered to these pads."
+LED4,WHITE_LED,LED XLAMP COOL WHITE 6500K SMD,Cree LED,MLBAWT-A1-0000-000W51,DigiKey,MLBAWT-A1-0000-000W51CT-ND,my_white_led:cree-xlamp,back,yes,0.26,"The LED sits in the printed LED tray, with its two wires soldered to these pads."

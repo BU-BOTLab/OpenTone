@@ -1,0 +1,99 @@
+ref,value,description,manufacturer,manufacturer_part_number,supplier,supplier_part_number,footprint,side,fitted,unit_price_usd,notes
+BT2,BH34AAL,BATT HOLDER AA 4 CELL SOLDER LUG,MPD (Memory Protection Devices),BH34AAL,DigiKey,BH34AAL-ND,AAA_batt_holder:BAT_BH34AAL,back,no,1.71,"Not fitted on the unit used in the validation study, which ran on the power adapter. The adapter's jack is wired to the + and - pads of this part. BH34AAL holds four AA cells; the schematic labels it 4xAAA."
+BZ1,5V Buzzer 2.7kHz,BUZZER MAGN 5V 0.38 X 0.38 SMD,"PUI Audio, Inc.",SMI-1027-T-5V-R,DigiKey,668-SMI-1027-T-5V-RCT-ND,SMI_buzzer:SMI-1027,front,yes,2.77,Optional: the firmware does not sound it.
+C1,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C3,2.2uF,CAP CER 2.2UF 25V X5R 0603,Murata Electronics,GRM188R61E225KA12D,DigiKey,490-10731-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.10,
+C4,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.14,
+C5,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C6,120pF,CAP CER 120PF 50V C0G/NP0 0603,Samsung Electro-Mechanics,CL10C121JB8NNNC,DigiKey,1276-1160-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.10,
+C7,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C8,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C9,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.14,
+C10,1nF,CAP CER 1000PF 50V X7R 0603,Samsung Electro-Mechanics,CL10B102KB8NNNC,DigiKey,1276-1018-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.10,"First-stage feedback capacitor, blue. The supplier number in the design, 1276-CL03B102KOSVPNCCT-ND, is an 0201 part and does not fit the 0603 pads; this is the same value and dielectric in 0603."
+C11,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C12,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C13,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C14,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C15,1nF,CAP CER 1000PF 50V X7R 0603,Samsung Electro-Mechanics,CL10B102KB8NNNC,DigiKey,1276-1018-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.10,"First-stage feedback capacitor, red. The supplier number in the design, 1276-CL03B102KOSVPNCCT-ND, is an 0201 part and does not fit the 0603 pads; this is the same value and dielectric in 0603."
+C16,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C17,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C18,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C19,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C20,1nF,CAP CER 1000PF 50V X7R 0603,Samsung Electro-Mechanics,CL10B102KB8NNNC,DigiKey,1276-1018-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.10,"First-stage feedback capacitor, green. The supplier number in the design, 1276-CL03B102KOSVPNCCT-ND, is an 0201 part and does not fit the 0603 pads; this is the same value and dielectric in 0603."
+C21,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C22,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C23,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C24,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C25,0.1uF,CAP CER 0.1UF 16V X7R 0603,YAGEO,CC0603KRX7R7BB104,DigiKey,311-1088-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.08,
+C26,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.14,
+C27,1.0uF,CAP CER 1UF 16V X7R 0603,Samsung Electro-Mechanics,CL10B105KO8NNNC,DigiKey,1276-1019-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.10,
+C28,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.14,
+C29,1.0uF,CAP CER 1UF 16V X7R 0603,Samsung Electro-Mechanics,CL10B105KO8NNNC,DigiKey,1276-1019-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.10,
+C30,4.7uF,CAP CER 4.7UF 16V X5R 0603,Samsung Electro-Mechanics,CL10A475KO8NNNC,DigiKey,1276-1784-1-ND,Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder,front,yes,0.14,
+D1,LED,LED GREEN CLEAR CHIP SMD R/A,Lite-On Inc.,LTST-S270KGKT,DigiKey,160-1478-1-ND,my_RA_LED:LED_0603_RA,front,yes,0.16,"The silkscreen draws it backwards: + belongs at the top, with the LED pointing left."
+D2,LED,LED RED CLEAR CHIP SMD R/A,Lite-On Inc.,LTST-S270KRKT,DigiKey,160-1479-1-ND,my_RA_LED:LED_0603_RA,front,yes,0.17,"The silkscreen draws it backwards: + belongs at the top, with the LED pointing left."
+D3,LED,LED RED CLEAR CHIP SMD R/A,Lite-On Inc.,LTST-S270KRKT,DigiKey,160-1479-1-ND,my_RA_LED:LED_0603_RA,front,yes,0.17,
+J1,PRT-14417,QWIIC CONNECTOR SMD 4-PIN,SparkFun Electronics,14417,DigiKey,1568-14417-ND,my_QUIIC:SPARKFUN_PRT-14417,front,yes,0.60,Qwiic socket for the display. Labelled J4 on the board.
+J2,"2x4 socket, 2.00 mm",CONN SOCKET 2X4 2MM FEMALE R/A GOLD,Sullins Connector Solutions,NPPN042FJFN-RC,DigiKey,S5753-04-ND,my_Header:header_2x4_2mm,back,yes,1.40,"Female, right angle, for the header of the optics board. The part number in the design is a header with pins."
+J3,Conn_01x06_Pin,CONN HEADER SMD R/A 6POS 2.54MM,Harwin Inc.,M20-8890645,DigiKey,952-3235-ND,my_Header:HARWIN_M20-8890645,front,yes,1.17,"Header for the USB-serial cable. Pads: 1 GND, 4 RXD, 5 TXD."
+J4,AVR-ISP-6,CONN HEADER SMD 6POS 2.54MM,CNC Tech,3020-06-0300-00,DigiKey,1175-1864-ND,my_Header:smd-2x3-0.1in,front,yes,0.54,Programming header (AVR ISP). Labelled J1 on the board. It fits tightly beside the Qwiic socket J1 and BZ1.
+JP1,JPR2,,,,,,Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm,front,no,,"Solder jumper closed by a copper bridge on the board, so nothing is fitted. It joins +6V to the supply of the LED driver; do not cut it."
+L1,22uH,FIXED IND 22UH 320MA 920 MOHM,Murata Power Solutions Inc.,82223C,DigiKey,811-2475-1-ND,Inductor_SMD:L_1210_3225Metric,front,yes,0.60,
+N1,SparkFun Qwiic OLED,OLED DISPLAY 0.91IN 128X32 QWIIC,SparkFun Electronics,LCD-24606,SparkFun,LCD-24606,,,yes,9.95,
+N2,Qwiic cable 10cm,FLEXIBLE QWIIC CABLE 100MM,SparkFun Electronics,PRT-17259,SparkFun,PRT-17259,,,yes,1.95,"The design names PRT-14427, which is no longer sold; SparkFun names PRT-17259 as its successor."
+N3,IC Socket,CONN IC DIP SOCKET 28POS TIN,TE Connectivity AMP Connectors,1-2199298-9,DigiKey,A120353-ND,,,yes,0.99,
+Q1,TTC1949,TRANS NPN 50V 0.5A S-MINI,Toshiba Semiconductor and Storage,"TTC1949-GR,LF",DigiKey,TTC1949-GRLFCT-ND,Package_TO_SOT_SMD:SOT-23-3,front,yes,0.28,
+Q2,BSS138,MOSFET N-CH 50V 220MA SOT23-3,onsemi,BSS138,DigiKey,BSS138CT-ND,Package_TO_SOT_SMD:SOT-23,front,yes,0.33,Switches the buzzer.
+Q3,BSS138,MOSFET N-CH 50V 220MA SOT23-3,onsemi,BSS138,DigiKey,BSS138CT-ND,Package_TO_SOT_SMD:SOT-23,front,yes,0.33,
+Q4,BSS138,MOSFET N-CH 50V 220MA SOT23-3,onsemi,BSS138,DigiKey,BSS138CT-ND,Package_TO_SOT_SMD:SOT-23,front,yes,0.33,
+R1,1k,RES 1K OHM 1% 1/10W 0603,YAGEO,RC0603FR-071KL,DigiKey,311-1.00KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R2,1k,RES 1K OHM 1% 1/10W 0603,YAGEO,RC0603FR-071KL,DigiKey,311-1.00KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R3,1k,RES 1K OHM 1% 1/10W 0603,YAGEO,RC0603FR-071KL,DigiKey,311-1.00KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R4,10k,RES 10K OHM 1% 1/10W 0603,"KOA Speer Electronics, Inc.",RK73H1JTTD1002F,DigiKey,2019-RK73H1JTTD1002FCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R5,1k,RES 1K OHM 1% 1/10W 0603,YAGEO,RC0603FR-071KL,DigiKey,311-1.00KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R6,1k,RES 1K OHM 1% 1/10W 0603,YAGEO,RC0603FR-071KL,DigiKey,311-1.00KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R7,1k,RES 1K OHM 1% 1/10W 0603,YAGEO,RC0603FR-071KL,DigiKey,311-1.00KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R8,10,RES 10 OHM 1% 1/10W 0603,Stackpole Electronics Inc,RMCF0603FT10R0,DigiKey,RMCF0603FT10R0CT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R9,4.7k,RES SMD 4.7K OHM 1% 1/10W 0603,Panasonic Industry,ERJ-3EKF4701V,DigiKey,P4.70KHCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R10,4.7k,RES SMD 4.7K OHM 1% 1/10W 0603,Panasonic Industry,ERJ-3EKF4701V,DigiKey,P4.70KHCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R11,5.1M,RES 5.1M OHM 5% 1/10W 0603,YAGEO,RC0603JR-075M1L,DigiKey,311-5.1MGRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.11,"First-stage (transimpedance) feedback, blue."
+R12,10k,RES 10K OHM 1% 1/10W 0603,"KOA Speer Electronics, Inc.",RK73H1JTTD1002F,DigiKey,2019-RK73H1JTTD1002FCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R13,10k,RES 10K OHM 1% 1/10W 0603,"KOA Speer Electronics, Inc.",RK73H1JTTD1002F,DigiKey,2019-RK73H1JTTD1002FCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R14,100k,RES 100K OHM 1% 1/10W 0603,YAGEO,RC0603FR-07100KL,DigiKey,311-100KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,"Second-stage feedback, blue."
+R15,5.1M,RES 5.1M OHM 5% 1/10W 0603,YAGEO,RC0603JR-075M1L,DigiKey,311-5.1MGRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.11,"First-stage (transimpedance) feedback, red."
+R16,10k,RES 10K OHM 1% 1/10W 0603,"KOA Speer Electronics, Inc.",RK73H1JTTD1002F,DigiKey,2019-RK73H1JTTD1002FCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R17,10k,RES 10K OHM 1% 1/10W 0603,"KOA Speer Electronics, Inc.",RK73H1JTTD1002F,DigiKey,2019-RK73H1JTTD1002FCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R18,100k,RES 100K OHM 1% 1/10W 0603,YAGEO,RC0603FR-07100KL,DigiKey,311-100KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,"Second-stage feedback, red."
+R19,5.1M,RES 5.1M OHM 5% 1/10W 0603,YAGEO,RC0603JR-075M1L,DigiKey,311-5.1MGRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.11,"First-stage (transimpedance) feedback, green."
+R20,10k,RES 10K OHM 1% 1/10W 0603,"KOA Speer Electronics, Inc.",RK73H1JTTD1002F,DigiKey,2019-RK73H1JTTD1002FCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R21,10k,RES 10K OHM 1% 1/10W 0603,"KOA Speer Electronics, Inc.",RK73H1JTTD1002F,DigiKey,2019-RK73H1JTTD1002FCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R22,100k,RES 100K OHM 1% 1/10W 0603,YAGEO,RC0603FR-07100KL,DigiKey,311-100KHRCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,"Second-stage feedback, green."
+R23,75k,RES SMD 75K OHM 1% 1/10W 0603,YAGEO,AC0603FR-0775KL,DigiKey,YAG3629CT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R24,22k,RES SMD 22K OHM 1% 1/10W 0603,YAGEO,AC0603FR-0722KL,DigiKey,311-22KLDCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.11,
+R25,49.9k,RES SMD 49.9K OHM 1% 1/10W 0603,YAGEO,AC0603FR-0749K9L,DigiKey,311-49.9KLDCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R26,49.9k,RES SMD 49.9K OHM 1% 1/10W 0603,YAGEO,AC0603FR-0749K9L,DigiKey,311-49.9KLDCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R27,4.7k,RES SMD 4.7K OHM 1% 1/10W 0603,Panasonic Industry,ERJ-3EKF4701V,DigiKey,P4.70KHCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R28,4.7k,RES SMD 4.7K OHM 1% 1/10W 0603,Panasonic Industry,ERJ-3EKF4701V,DigiKey,P4.70KHCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+R29,0R,,,,,,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,no,,
+R30,4.7k,RES SMD 4.7K OHM 1% 1/10W 0603,Panasonic Industry,ERJ-3EKF4701V,DigiKey,P4.70KHCT-ND,Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder,front,yes,0.10,
+S2,EG1224,SWITCH SLIDE SPDT,E-Switch,EG1224,DigiKey,EG2585-ND,my_EG_SW:SW_EG1224,front,yes,1.00,"Power switch. The part number in the design, NKK SS312SAH4-R, does not fit these pads."
+SW2,SW_Push,SWITCH PUSH SPST-NO 0.4VA 20V,E-Switch,800SP9B6M6RE,DigiKey,EG2615-ND,my_Switch:800SP9_EWI,front,yes,3.54,
+SW3,SW_Push,SWITCH PUSH SPST-NO 0.4VA 20V,E-Switch,800SP9B6M6RE,DigiKey,EG2615-ND,my_Switch:800SP9_EWI,front,yes,3.54,
+TP4,RED,,,,,,TestPoint:TestPoint_Pad_D1.5mm,front,no,,
+TP5,GREEN,,,,,,TestPoint:TestPoint_Pad_D1.5mm,front,no,,
+TP6,BLUE,,,,,,TestPoint:TestPoint_Pad_D1.5mm,front,no,,
+TP7,GND,,,,,,TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm,front,no,,
+U1,MTE1S0506MC,DC DC CONVERTER 6V 1W,Murata Power Solutions Inc.,MTE1S0506MC,DigiKey,811-2825-5-ND,my_Murata_DCDC:muRata-SO14,front,yes,7.54,
+U2,MCP4922,IC DAC 12BIT 14-SOIC,Microchip Technology,MCP4922T-E/SL,DigiKey,MCP4922T-E/SLCT-ND,Package_SO:SO-14_3.9x8.65mm_P1.27mm,front,yes,3.46,
+U3,OPA202,IC OP AMP 1CH 8-SOIC,Texas Instruments,OPA202IDR,DigiKey,296-51494-1-ND,Package_SO:SO-8_3.9x4.9mm_P1.27mm,front,yes,0.74,The schematic labels it TLV271; fit the OPA202.
+U4,MCP3204,IC ADC 12BIT 14-SOIC,Microchip Technology,MCP3204T-CI/SL,DigiKey,MCP3204T-CI/SLCT-ND,Package_SO:SOIC-14_3.9x8.7mm_P1.27mm,front,yes,1.72,
+U5,ADA4817-1ARD,IC OP AMP 1CH 8-SOIC-EP,Analog Devices Inc.,ADA4817-1ARDZ-R7,DigiKey,505-ADA4817-1ARDZ-R7CT-ND,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm,front,yes,11.50,
+U6,OPA202,IC OP AMP 1CH 8-SOIC,Texas Instruments,OPA202IDR,DigiKey,296-51494-1-ND,Package_SO:SO-8_3.9x4.9mm_P1.27mm,front,yes,0.74,
+U7,ADA4817-1ARD,IC OP AMP 1CH 8-SOIC-EP,Analog Devices Inc.,ADA4817-1ARDZ-R7,DigiKey,505-ADA4817-1ARDZ-R7CT-ND,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm,front,yes,11.50,
+U8,OPA202,IC OP AMP 1CH 8-SOIC,Texas Instruments,OPA202IDR,DigiKey,296-51494-1-ND,Package_SO:SO-8_3.9x4.9mm_P1.27mm,front,yes,0.74,
+U9,ADA4817-1ARD,IC OP AMP 1CH 8-SOIC-EP,Analog Devices Inc.,ADA4817-1ARDZ-R7,DigiKey,505-ADA4817-1ARDZ-R7CT-ND,Package_SO:SOIC-8-1EP_3.9x4.9mm_P1.27mm_EP2.29x3mm,front,yes,11.50,
+U10,OPA202,IC OP AMP 1CH 8-SOIC,Texas Instruments,OPA202IDR,DigiKey,296-51494-1-ND,Package_SO:SO-8_3.9x4.9mm_P1.27mm,front,yes,0.74,
+U11,ATmega328P,IC MCU 8BIT 32KB FLASH 28DIP,Microchip Technology,ATMEGA328P-PU,DigiKey,ATMEGA328P-PU-ND,Package_DIP:DIP-28_W7.62mm,front,yes,2.89,"Microcontroller. The tracks from pins 27 and 28 are rewired at assembly (assembly guide, step 1)."
+U12,LDL1117S50,IC REG LINEAR 5V 1.2A SOT-223,STMicroelectronics,LDL1117S50R,DigiKey,497-17240-1-ND,Package_TO_SOT_SMD:SOT-223-3_TabPin2,front,yes,0.41,5 V regulator; the schematic labels it LDL1117.
+U13,TPS72301DBV,IC REG LIN NEG ADJ 200MA SOT23-5,Texas Instruments,TPS72301DBVR,DigiKey,296-27049-1-ND,Package_TO_SOT_SMD:SOT-23-5,front,yes,4.01,
+U15,LD1117S33,IC REG LINEAR 3.3V 800MA SOT-223,STMicroelectronics,LD1117S33CTR,DigiKey,497-1241-1-ND,Package_TO_SOT_SMD:SOT-223-3_TabPin2,front,yes,0.40,3.3 V regulator; the schematic labels it LDL1117.

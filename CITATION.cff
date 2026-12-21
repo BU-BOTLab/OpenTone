@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use OpenTone, please cite the paper below."
+type: software
+title: "OpenTone"
+version: "1.0"
+repository-code: "https://github.com/BU-BOTLab/OpenTone"
+authors:
+  - family-names: Dashti
+    given-names: Khashayar
+  - family-names: Hazen
+    given-names: Eric
+  - family-names: Lin Wei
+    given-names: Lina
+preferred-citation:
+  type: article
+  title: "OpenTone: An Open-Source Colorimeter for Quantitative Measurements of Skin Tone"
+  authors:
+    - family-names: Dashti
+      given-names: Khashayar
+    - family-names: Mehendale
+      given-names: Aarohi M.
+    - family-names: Karrobi
+      given-names: Kavon
+    - family-names: Lin Wei
+      given-names: Lina
+    - family-names: Hazen
+      given-names: Eric
+    - family-names: Guruprasad
+      given-names: Shripreetika
+    - family-names: Stone
+      given-names: Emma
+    - family-names: Alikhani
+      given-names: Kathy
+    - family-names: Zeim
+      given-names: Jason M.
+    - family-names: Roblyer
+      given-names: Darren

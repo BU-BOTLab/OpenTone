@@ -1,0 +1,14 @@
+item,description,supplier,supplier_part_number,qty,price_usd,one_device_usd,notes
+Filament,"eSUN PLA+, black, 1.75 mm, 1 kg spool",MatterHackers,M-VTK-KKVM,,22.99,2.21,"For the six printed parts, which weigh 96 g printed solid"
+Screws for the display,"Socket head screw, M3 x 6 mm, 18-8 stainless steel, pack of 100",McMaster-Carr,91292A111,2,11.58,0.23,
+Screw for the housing,"Socket head screw, M3 x 12 mm, 18-8 stainless steel, pack of 100",McMaster-Carr,91292A114,1,7.11,0.07,
+Nuts,"Hex nut, M3, 18-8 stainless steel, pack of 100",McMaster-Carr,91828A211,3,5.68,0.17,"Two for the display, one for the housing"
+Thin wire,"Wire-wrap wire, 30 AWG, 200 m",Adafruit,1446,,7.50,0.01,"From the LED to the LED pads of the optics board, and for the two rewired tracks of the main board (assembly, step 1)"
+Wire for the barrel jack,"Hook-up wire, 22 AWG, solid, 25 ft",SparkFun,PRT-08023,,5.95,0.16,Two short wires from the jack's screw terminals to the + and - pads of BT2
+Glue,"Loctite 409 gel super glue, 0.1 fl oz tube",McMaster-Carr,7608A56,,7.16,0.12,Fixes the LED in the LED tray; epoxy also works
+Power adapter,"Arkare 6 V DC, 1 A, input AC 100-240 V, centre positive, with interchangeable tips",Amazon,B0BKFTN2Q2,1,9.99,9.99,"Its plug is 5.5 x 2.5 mm; the listing gives it as compatible with 5.5 x 2.1 mm, the size of the barrel jack"
+Barrel jack,"Posdou female DC barrel jack with screw terminals, 5.5 x 2.1 mm, pack of 10",Amazon,B015OCV5Y8,1,4.99,0.50,"One is needed. Wired to the + and - pads of BT2 on the main board; friction holds it in the hole at the back of the housing, so another jack must be the same size"
+White reference,"PTFE puck, 2 in diameter, 0.5 in thick",McMaster-Carr,8596K113,1,7.46,7.46,
+Velvet,"Black self-adhesive velvet fabric, 2 sheets of 17.3 x 39.3 in",Amazon,B08TMTM1ZT,,11.98,0.27,"The dark reference, and the velvet inside the device"
+Programmer,"HiLetgo USBtinyISP AVR ISP programmer, 6-pin and 10-pin",Amazon,B01CZVZ1XM,1,9.19,,"Bought once. For the programming header J4 of the main board, which takes a 6-pin plug; check that the cable has one"
+USB-serial cable,"DTECH USB to TTL serial adapter cable, 5 V, FTDI FT232RL, 6-pin 0.1 in socket, 6 ft",Amazon,B07RBK2P47,1,,,Bought once. Connects header J3 of the main board to the computer

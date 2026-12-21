@@ -1,0 +1,142 @@
+participant,sex,age_band,race,ethnicity,fitzpatrick_part1_score,fitzpatrick_part1_type,fitzpatrick_part2_type
+S001,Male,20-29,Middle Eastern,Non-Hispanic/Latino,20,III,3
+S002,Female,20-29,White,Non-Hispanic/Latino,17,III,2
+S003,Male,20-29,Middle Eastern,Non-Hispanic/Latino,29,IV,4
+S004,Female,30-39,White Hispanic,Hispanic/Latino,,,
+S005,Female,30-39,White,Non-Hispanic/Latino,24,III,3
+S006,Female,40-69,White,Non-Hispanic/Latino,17,III,3
+S007,Female,40-69,Black/African-American,Hispanic/Latino,27,IV,2
+S008,Female,40-69,Black/African-American,Non-Hispanic/Latino,25,III,5
+S009,Female,40-69,White,Non-Hispanic/Latino,17,III,2
+S010,Female,40-69,Middle Eastern,Non-Hispanic/Latino,16,II,2
+S011,Male,30-39,South Asian,Non-Hispanic/Latino,25,III,5
+S012,Female,40-69,Black/African-American,Non-Hispanic/Latino,24,III,3
+S013,Female,40-69,White,Non-Hispanic/Latino,24,III,3
+S014,Female,40-69,Other,Non-Hispanic/Latino,32,V-VI,4
+S015,Male,30-39,White Hispanic,Hispanic/Latino,26,IV,3
+S016,Female,40-69,Other,Non-Hispanic/Latino,25,III,5
+S017,Female,30-39,Middle Eastern,Non-Hispanic/Latino,22,III,3
+S018,Female,20-29,White Hispanic,Hispanic/Latino,17,III,2
+S019,Female,40-69,Middle Eastern,Non-Hispanic/Latino,20,III,3
+S020,Male,20-29,Middle Eastern,Non-Hispanic/Latino,28,IV,4
+S021,Female,40-69,Black/African-American,Non-Hispanic/Latino,26,IV,3
+S022,Male,30-39,Black/African-American,Non-Hispanic/Latino,38,V-VI,5
+S023,Female,20-29,White,Non-Hispanic/Latino,20,III,2
+S024,Male,,South Asian,Non-Hispanic/Latino,23,III,5
+S025,Female,20-29,East Asian,Non-Hispanic/Latino,21,III,3
+S026,Male,20-29,Non-white Hispanic,Hispanic/Latino,36,V-VI,5
+S027,Male,20-29,South Asian,Non-Hispanic/Latino,34,V-VI,4
+S028,Female,20-29,East Asian; Middle Eastern,Non-Hispanic/Latino,26,IV,5
+S029,Male,30-39,East Asian,Non-Hispanic/Latino,19,III,3
+S030,Male,20-29,White,Non-Hispanic/Latino,23,III,4
+S031,Male,20-29,Non-white Hispanic,Hispanic/Latino,24,III,4
+S032,Female,20-29,White; East Asian,Non-Hispanic/Latino,19,III,3
+S033,Female,20-29,White,Non-Hispanic/Latino,25,III,3
+S034,Female,20-29,White,Non-Hispanic/Latino,24,III,3
+S035,Female,20-29,Middle Eastern,Non-Hispanic/Latino,26,IV,4
+S036,Female,20-29,White,Non-Hispanic/Latino,14,II,3
+S037,Female,20-29,Non-white Hispanic,Hispanic/Latino,30,IV,5
+S038,Female,20-29,South Asian,Non-Hispanic/Latino,30,IV,5
+S039,Female,30-39,White,Non-Hispanic/Latino,26,IV,3
+S040,Male,30-39,White Hispanic,Hispanic/Latino,8,II,1
+S041,Male,30-39,White Hispanic,Hispanic/Latino,18,III,3
+S042,Male,30-39,Middle Eastern,Non-Hispanic/Latino,24,III,2
+S043,Female,30-39,Non-white Hispanic,Hispanic/Latino,27,IV,5
+S044,Male,30-39,Non-white Hispanic,Hispanic/Latino,24,III,5
+S045,Female,30-39,South Asian,Non-Hispanic/Latino,26,IV,3
+S046,Female,30-39,South Asian,Non-Hispanic/Latino,30,IV,3
+S047,Male,20-29,Middle Eastern,Non-Hispanic/Latino,25,III,4
+S048,Male,30-39,East Asian,Non-Hispanic/Latino,27,IV,
+S049,Female,30-39,East Asian,Non-Hispanic/Latino,31,V-VI,3
+S050,Female,30-39,East Asian,Non-Hispanic/Latino,26,IV,4
+S051,Female,30-39,South Asian,Non-Hispanic/Latino,25,III,4
+S052,Female,20-29,White; Black/African-American,Hispanic/Latino,27,IV,4
+S053,Male,20-29,Black/African-American,Non-Hispanic/Latino,27,IV,5
+S054,Male,30-39,South Asian,Non-Hispanic/Latino,30,IV,3
+S055,Female,20-29,White,Non-Hispanic/Latino,17,III,2
+S056,Female,20-29,South Asian,Non-Hispanic/Latino,29,IV,4
+S057,Female,20-29,South Asian,Non-Hispanic/Latino,31,V-VI,4
+S058,Female,20-29,East Asian,Non-Hispanic/Latino,19,III,3
+S059,Female,20-29,White,Non-Hispanic/Latino,22,III,3
+S060,Female,40-69,Black/African-American,Non-Hispanic/Latino,25,III,3
+S061,Female,20-29,East Asian,Non-Hispanic/Latino,24,III,3
+S062,Female,30-39,White Hispanic,Hispanic/Latino,20,III,3
+S063,Male,30-39,South Asian,Non-Hispanic/Latino,19,III,4
+S064,Male,30-39,White,Non-Hispanic/Latino,12,II,2
+S065,Female,20-29,White,Non-Hispanic/Latino,22,III,4
+S066,Male,20-29,White Hispanic,Hispanic/Latino,27,IV,3
+S067,Female,20-29,White Hispanic,Hispanic/Latino,28,IV,5
+S068,Male,30-39,Black/African-American,Non-Hispanic/Latino,29,IV,6
+S069,Female,20-29,South Asian,Non-Hispanic/Latino,29,IV,3
+S070,Female,20-29,Middle Eastern,Non-Hispanic/Latino,20,III,3
+S071,Male,30-39,South Asian,Non-Hispanic/Latino,25,III,5
+S072,Female,30-39,White Hispanic,Hispanic/Latino,32,V-VI,4
+S073,Female,20-29,White,Non-Hispanic/Latino,21,III,4
+S074,Male,20-29,Middle Eastern,Non-Hispanic/Latino,30,IV,4
+S075,Male,20-29,Middle Eastern,Non-Hispanic/Latino,22,III,3
+S076,Female,20-29,Middle Eastern,Non-Hispanic/Latino,22,III,5
+S077,Female,20-29,Middle Eastern,Non-Hispanic/Latino,29,IV,4
+S078,Female,20-29,Black/African-American,Non-Hispanic/Latino,32,V-VI,3
+S079,Male,20-29,East Asian,Non-Hispanic/Latino,27,IV,4
+S080,Female,40-69,East Asian,Non-Hispanic/Latino,32,V-VI,4
+S081,Female,20-29,Black/African-American,Non-Hispanic/Latino,31,V-VI,6
+S082,Female,30-39,South Asian,Non-Hispanic/Latino,33,V-VI,5
+S083,Female,20-29,White,Hispanic/Latino,20,III,3
+S084,Female,30-39,Non-white Hispanic,Hispanic/Latino,26,IV,3
+S085,Female,40-69,White Hispanic,Hispanic/Latino,26,IV,4
+S086,Male,20-29,White,Non-Hispanic/Latino,20,III,3
+S087,Male,20-29,East Asian,Non-Hispanic/Latino,30,IV,4
+S088,Male,20-29,East Asian,Non-Hispanic/Latino,35,V-VI,4
+S089,Male,20-29,Non-white Hispanic; Middle Eastern,Hispanic/Latino,35,V-VI,5
+S090,Male,20-29,White,Non-Hispanic/Latino,12,II,1
+S091,Female,,Non-white Hispanic,Hispanic/Latino,26,IV,4
+S092,Male,30-39,Black/African-American,Non-Hispanic/Latino,28,IV,4
+S093,Female,20-29,Black/African-American,Non-Hispanic/Latino,26,IV,6
+S094,Male,30-39,Middle Eastern,Non-Hispanic/Latino,32,V-VI,4
+S095,Female,30-39,Middle Eastern,Non-Hispanic/Latino,14,II,4
+S096,Male,20-29,White,Non-Hispanic/Latino,17,III,3
+S097,Female,30-39,East Asian,Non-Hispanic/Latino,24,III,4
+S098,Female,30-39,Middle Eastern,Non-Hispanic/Latino,27,IV,4
+S099,Male,40-69,Middle Eastern,Non-Hispanic/Latino,30,IV,4
+S100,Male,30-39,Middle Eastern,Non-Hispanic/Latino,21,III,4
+S101,Male,40-69,White,Non-Hispanic/Latino,24,III,3
+S102,Male,30-39,Non-white Hispanic,Hispanic/Latino,26,IV,4
+S103,Male,20-29,White Hispanic,Hispanic/Latino,26,IV,4
+S104,Female,20-29,Middle Eastern,Non-Hispanic/Latino,32,V-VI,5
+S105,Female,20-29,White,Non-Hispanic/Latino,26,IV,4
+S106,Female,20-29,White,Non-Hispanic/Latino,25,III,5
+S107,Female,20-29,White,Non-Hispanic/Latino,25,III,4
+S108,Male,20-29,White Hispanic,Hispanic/Latino,18,III,2
+S109,Female,30-39,Non-white Hispanic,Hispanic/Latino,29,IV,4
+S110,Female,40-69,White,Non-Hispanic/Latino,25,III,4
+S111,Male,40-69,Middle Eastern,Non-Hispanic/Latino,24,III,3
+S112,Male,30-39,Other,Non-Hispanic/Latino,27,IV,6
+S113,Female,20-29,Black/African-American,Non-Hispanic/Latino,27,IV,6
+S114,Female,30-39,Middle Eastern,Non-Hispanic/Latino,20,III,4
+S115,Female,30-39,White; East Asian,Non-Hispanic/Latino,24,III,4
+S116,Female,20-29,Black/African-American,Non-Hispanic/Latino,32,V-VI,4
+S117,Female,20-29,Black/African-American,Non-Hispanic/Latino,31,V-VI,4
+S118,Female,30-39,Black/African-American,Non-Hispanic/Latino,31,V-VI,5
+S119,Female,20-29,Middle Eastern,Non-Hispanic/Latino,28,IV,4
+S120,Female,30-39,Middle Eastern,Non-Hispanic/Latino,26,IV,4
+S121,Female,20-29,Middle Eastern,Non-Hispanic/Latino,25,III,4
+S122,Female,30-39,Middle Eastern,Non-Hispanic/Latino,25,III,5
+S123,Female,20-29,Middle Eastern,Non-Hispanic/Latino,31,V-VI,5
+S124,Female,20-29,South Asian,Non-Hispanic/Latino,27,IV,6
+S125,Female,30-39,White,Non-Hispanic/Latino,29,IV,4
+S126,Female,20-29,White,Non-Hispanic/Latino,21,III,2
+S127,Female,30-39,Middle Eastern,Non-Hispanic/Latino,13,II,3
+S128,Male,20-29,South Asian,Non-Hispanic/Latino,23,III,5
+S129,Female,20-29,White,Non-Hispanic/Latino,22,III,3
+S130,Female,40-69,White,Non-Hispanic/Latino,25,III,5
+S131,Male,40-69,White,Hispanic/Latino,14,II,2
+S132,Male,30-39,White Hispanic,Hispanic/Latino,24,III,3
+S133,Female,30-39,White Hispanic,Hispanic/Latino,21,III,4
+S134,Female,30-39,White,Hispanic/Latino,12,II,3
+S135,Female,30-39,White; Black/African-American,Non-Hispanic/Latino,17,III,4
+S136,Male,30-39,Other,Non-Hispanic/Latino,21,III,3
+S137,Female,20-29,East Asian,Non-Hispanic/Latino,25,III,3
+S138,Female,20-29,White,Non-Hispanic/Latino,19,III,3
+S139,Female,20-29,White,Non-Hispanic/Latino,15,II,3
+S140,Male,30-39,Middle Eastern,Non-Hispanic/Latino,24,III,3
+S141,Male,20-29,South Asian,Non-Hispanic/Latino,29,IV,5
